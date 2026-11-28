@@ -1,0 +1,345 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_001",
+      "name": "Aarav Sharma",
+      "email": "demo@nutrilens.ai",
+      "passwordHash": "$2b$10$kzKVA9aRykFHSSTtdRnGTuTTbWyUekq941L4KlJK38zovquL7yewm",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "profiles": [
+    {
+      "userId": "usr_demo_001",
+      "age": 12,
+      "heightCm": 175,
+      "weightKg": 70,
+      "activityLevel": "sedentary",
+      "dietaryPreferences": [
+        "balanced",
+        "high_protein"
+      ],
+      "allergies": [
+        "peanuts"
+      ],
+      "goals": [
+        "muscle_gain",
+        "energy_boost"
+      ],
+      "bmi": 22.9,
+      "bmiCategory": "Normal weight",
+      "updatedAt": "2026-11-28T12:58:51.067Z"
+    }
+  ],
+  "scans": [
+    {
+      "id": "scan_demo_001",
+      "userId": "usr_demo_001",
+      "fileName": "greek-yogurt-label.jpg",
+      "extracted": {
+        "productName": "Greek Strained Plain Yogurt",
+        "servingSize": "150g",
+        "calories": 95,
+        "protein": 15,
+        "carbohydrates": 5.5,
+        "totalFat": 0.4,
+        "saturatedFat": 0.2,
+        "transFat": 0,
+        "totalSugar": 4.8,
+        "addedSugar": 0,
+        "sodium": 55,
+        "fiber": 0,
+        "ingredients": [
+          "Pasteurized Skim Milk",
+          "Live Active Yogurt Cultures"
+        ],
+        "allergenStatements": [
+          "Contains: Milk"
+        ]
+      },
+      "confidence": 0.94,
+      "warnings": [],
+      "confirmed": true,
+      "scoreBreakdown": {
+        "score": 91,
+        "grade": "A",
+        "summary": "High protein, zero added sugar, and very low saturated fat and sodium.",
+        "positives": [
+          "15g protein per serving",
+          "0g added sugar",
+          "Low sodium (55mg)"
+        ],
+        "concerns": [
+          "Contains milk allergen"
+        ]
+      },
+      "createdAt": "2026-11-20T14:15:00.000Z",
+      "updatedAt": "2026-11-20T14:16:00.000Z"
+    },
+    {
+      "id": "scan_demo_002",
+      "userId": "usr_demo_001",
+      "fileName": "crunchy-granola-bar.jpg",
+      "extracted": {
+        "productName": "Honey Oat Crunchy Granola Bar",
+        "servingSize": "42g",
+        "calories": 190,
+        "protein": 3.5,
+        "carbohydrates": 29,
+        "totalFat": 7,
+        "saturatedFat": 1.5,
+        "transFat": 0,
+        "totalSugar": 12,
+        "addedSugar": 11,
+        "sodium": 160,
+        "fiber": 2,
+        "ingredients": [
+          "Whole Grain Oats",
+          "Sugar",
+          "Canola Oil",
+          "Honey",
+          "Salt",
+          "Soy Lecithin"
+        ],
+        "allergenStatements": [
+          "Contains: Soy",
+          "May contain traces of tree nuts"
+        ]
+      },
+      "confidence": 0.88,
+      "warnings": [
+        "Added sugar is relatively high per 42g serving."
+      ],
+      "confirmed": true,
+      "scoreBreakdown": {
+        "score": 66,
+        "grade": "C",
+        "summary": "Scored 66/100 (Grade C). Watch out for moderate-high sugar (11g).",
+        "positives": [
+          "Contains dietary fiber (2g)",
+          "Zero trans fat"
+        ],
+        "concerns": [
+          "Moderate-high sugar (11g)"
+        ]
+      },
+      "createdAt": "2026-11-24T11:20:00.000Z",
+      "updatedAt": "2026-11-28T12:59:03.046Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_demo_001",
+      "userId": "usr_demo_001",
+      "title": "Comprehensive Metabolic & Vitamin Panel",
+      "fileName": "annual-lab-panel-nov2026.pdf",
+      "fileType": "application/pdf",
+      "reportDate": "2026-11-12",
+      "confirmed": true,
+      "warnings": [
+        "Vitamin D (25-OH) is below the standard reference range."
+      ],
+      "markers": [
+        {
+          "id": "m_1",
+          "name": "Hemoglobin",
+          "value": 14.8,
+          "unit": "g/dL",
+          "referenceRange": "13.5 - 17.5",
+          "status": "normal",
+          "flagged": false
+        },
+        {
+          "id": "m_2",
+          "name": "Fasting Glucose",
+          "value": 89,
+          "unit": "mg/dL",
+          "referenceRange": "70 - 99",
+          "status": "normal",
+          "flagged": false
+        },
+        {
+          "id": "m_3",
+          "name": "Vitamin D (25-OH)",
+          "value": 21,
+          "unit": "ng/mL",
+          "referenceRange": "30 - 100",
+          "status": "low",
+          "flagged": true
+        },
+        {
+          "id": "m_4",
+          "name": "LDL Cholesterol",
+          "value": 96,
+          "unit": "mg/dL",
+          "referenceRange": "< 100",
+          "status": "normal",
+          "flagged": false
+        },
+        {
+          "id": "m_5",
+          "name": "Vitamin B12",
+          "value": 460,
+          "unit": "pg/mL",
+          "referenceRange": "200 - 900",
+          "status": "normal",
+          "flagged": false
+        }
+      ],
+      "createdAt": "2026-11-12T16:40:00.000Z",
+      "updatedAt": "2026-11-28T13:00:55.288Z"
+    }
+  ],
+  "tracking": [
+    {
+      "id": "trk_1",
+      "userId": "usr_demo_001",
+      "date": "2026-09-15",
+      "weightKg": 74.2,
+      "bmi": 24.2,
+      "bmiCategory": "Normal weight",
+      "notes": "Baseline check-in"
+    },
+    {
+      "id": "trk_2",
+      "userId": "usr_demo_001",
+      "date": "2026-10-01",
+      "weightKg": 73.4,
+      "bmi": 24,
+      "bmiCategory": "Normal weight",
+      "notes": "Started higher protein breakfasts"
+    },
+    {
+      "id": "trk_3",
+      "userId": "usr_demo_001",
+      "date": "2026-10-18",
+      "weightKg": 72.8,
+      "bmi": 23.8,
+      "bmiCategory": "Normal weight",
+      "notes": "Consistent 4x/week workouts"
+    },
+    {
+      "id": "trk_4",
+      "userId": "usr_demo_001",
+      "date": "2026-11-05",
+      "weightKg": 72,
+      "bmi": 23.5,
+      "bmiCategory": "Normal weight",
+      "notes": "Switched snacks to Greek yogurt & fruit"
+    },
+    {
+      "id": "trk_5",
+      "userId": "usr_demo_001",
+      "date": "2026-11-25",
+      "weightKg": 71.5,
+      "bmi": 23.3,
+      "bmiCategory": "Normal weight",
+      "notes": "Feeling steady energy"
+    },
+    {
+      "id": "trk_1795870718555",
+      "userId": "usr_demo_001",
+      "date": "2026-11-28",
+      "weightKg": 71.5,
+      "bmi": 23.3,
+      "bmiCategory": "Normal weight",
+      "notes": "Profile update"
+    },
+    {
+      "id": "trk_1795870731066",
+      "userId": "usr_demo_001",
+      "date": "2026-11-28",
+      "weightKg": 70,
+      "bmi": 22.9,
+      "bmiCategory": "Normal weight",
+      "notes": "BMI Calculator check-in"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_demo_001",
+      "userId": "usr_demo_001",
+      "updatedAt": "2026-11-28T12:59:38.030Z",
+      "messages": [
+        {
+          "id": "msg_1",
+          "role": "assistant",
+          "content": "Hello Aarav! I am your NutriLens AI assistant. Ask me about nutrition labels, general lab marker definitions, or balanced meal ideas tailored to your profile.",
+          "sources": [
+            {
+              "title": "Dietary Guidelines & Nutrition Labeling",
+              "organization": "FDA / USDA FoodData Central"
+            }
+          ],
+          "createdAt": "2026-11-25T11:00:00.000Z"
+        },
+        {
+          "id": "msg_1795870766686_u",
+          "role": "user",
+          "content": "hi",
+          "createdAt": "2026-11-28T12:59:26.686Z"
+        },
+        {
+          "id": "msg_1795870766686_a",
+          "role": "assistant",
+          "content": "Based on your current profile (BMI 22.9, preferences: balanced, high_protein, allergies: peanuts), focusing on whole grains, adequate lean or plant protein, dietary fiber (25–35g/day), and minimizing added sugars is a strong general foundation. Ask me about specific nutrients, food-label fields, or general lab marker definitions!",
+          "sources": [
+            {
+              "title": "Healthy Diet Fact Sheet",
+              "organization": "World Health Organization (WHO)"
+            },
+            {
+              "title": "Nutrition Labeling Guidance",
+              "organization": "FDA / USDA"
+            }
+          ],
+          "createdAt": "2026-11-28T12:59:26.686Z"
+        },
+        {
+          "id": "msg_1795870773164_u",
+          "role": "user",
+          "content": "ji",
+          "createdAt": "2026-11-28T12:59:33.164Z"
+        },
+        {
+          "id": "msg_1795870773164_a",
+          "role": "assistant",
+          "content": "Based on your current profile (BMI 22.9, preferences: balanced, high_protein, allergies: peanuts), focusing on whole grains, adequate lean or plant protein, dietary fiber (25–35g/day), and minimizing added sugars is a strong general foundation. Ask me about specific nutrients, food-label fields, or general lab marker definitions!",
+          "sources": [
+            {
+              "title": "Healthy Diet Fact Sheet",
+              "organization": "World Health Organization (WHO)"
+            },
+            {
+              "title": "Nutrition Labeling Guidance",
+              "organization": "FDA / USDA"
+            }
+          ],
+          "createdAt": "2026-11-28T12:59:33.164Z"
+        },
+        {
+          "id": "msg_1795870778030_u",
+          "role": "user",
+          "content": "How should I read Added Sugar and Sodium on a food label?",
+          "createdAt": "2026-11-28T12:59:38.030Z"
+        },
+        {
+          "id": "msg_1795870778030_a",
+          "role": "assistant",
+          "content": "When reading packaged food labels, compare Added Sugars and Sodium per serving against Daily Value (%DV) benchmarks: 5% DV or less is considered low, while 20% DV or more is high. Always check the ingredient list and allergen statements alongside the nutrition table.",
+          "sources": [
+            {
+              "title": "How to Understand and Use the Nutrition Facts Label",
+              "organization": "U.S. FDA"
+            },
+            {
+              "title": "Healthy Diet Guidelines",
+              "organization": "World Health Organization (WHO)"
+            }
+          ],
+          "createdAt": "2026-11-28T12:59:38.030Z"
+        }
+      ]
+    }
+  ]
+}
